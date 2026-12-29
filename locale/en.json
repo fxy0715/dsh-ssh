@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SSH servers",
+    "description": "Manage SSH servers, test connections and verify host fingerprints in the sidebar. Supports password and private key authentication. Passwords stay in the Harness credential store. The agent can list servers and run remote commands."
+  }
+}
